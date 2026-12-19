@@ -1,0 +1,41 @@
+{
+    "version": 1,
+    "sessions": {
+        "b8dc8fe4-4651-4e4b-9252-b3919fb3a781": {
+            "updatedAt": 1797684994847,
+            "files": {
+                "g:\\Work\\Caching-Deck\\index.html": {
+                    "editCount": 1,
+                    "findings": [
+                        "cream-palette:cream/beige page background rgb(244, 235, 224)#1"
+                    ],
+                    "stopBaseline": {
+                        "version": 1,
+                        "engine": "0.1.51",
+                        "counts": {
+                            "f70825ed4e42b55c2c14b5a55b94e1da05f536a231acf495cb6aca3f433745da": 1
+                        }
+                    }
+                },
+                "g:\\Work\\Caching-Deck\\app.js": {
+                    "editCount": 2,
+                    "findings": []
+                }
+            }
+        },
+        "5b0e757a-7b8d-41e0-b1c9-44e813d39535": {
+            "updatedAt": 1797684920391,
+            "files": {
+                "g:\\Work\\Caching-Deck\\app.js": {
+                    "editCount": 2,
+                    "findings": [],
+                    "stopBaseline": {
+                        "version": 1,
+                        "engine": "0.1.51",
+                        "counts": {}
+                    }
+                }
+            }
+        }
+    }
+}
